@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://temir-lazer.github.io/sitemap.xml
